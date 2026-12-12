@@ -9,10 +9,8 @@ layout: cover
 
 <div class="brutal-badge">TIN HỌC ỨNG DỤNG LỚP 12 · DEMO ONLINE 1-1</div>
 
-# Tự tạo Website Portfolio trong 60 phút
-
-<div class="brutal-card mt-6">
-  Kết hợp <u>HTML / CSS</u> và <u>Trợ lý AI</u> để xuất bản trang web mang tên chính em.
+<div class="brutal-card-lime mt-6">
+  Tự tạo Website Portfolio trong 60 phút bằng <u>Trợ lý AI</u>
 </div>
 
 <!--
@@ -26,7 +24,6 @@ layout: cover
 
 <div class="brutal-badge">1. WARM-UP · KHỞI ĐỘNG</div>
 
-# 3 câu hỏi nhanh về em
 
 <div class="brutal-card mt-4 space-y-4">
   <p>1. Em từng dùng <u>công cụ AI</u> (ChatGPT, Gemini...) để làm gì?</p>
@@ -81,10 +78,6 @@ layout: cover
   <p>✅ Tự tay chỉnh sửa và <u>xuất bản link thật</u> lên Internet.</p>
 </div>
 
-<div class="brutal-warn mt-6">
-  Sản phẩm cuối buổi: 1 Website mang đúng tên & phong cách của em!
-</div>
-
 <!--
 ⏱️ PHÚT 09' – 11' (2 phút) | PHẦN 2: LEAD-IN (2/2)
 🗣️ Chốt Hook:
@@ -123,7 +116,7 @@ layout: cover
 <a href="https://facebook.com">Facebook của mình</a>
 ```
 
-<div class="brutal-warn mt-5">
+<div class="brutal-warn mt-4">
   Ví dụ: <code>&lt;h1&gt;</code> là tiêu đề lớn · <code>&lt;p&gt;</code> là đoạn văn · <code>&lt;a&gt;</code> là đường link.
 </div>
 
@@ -139,7 +132,7 @@ layout: cover
 
 # CSS: Trang trí giao diện
 
-<p class="mt-2">CSS đặt trong thẻ <code>&lt;style&gt;</code> để chỉnh <u>màu sắc & bố cục</u>.</p>
+<p class="mt-2">CSS đặt trong <code>&lt;style&gt;</code> để chỉnh <u>màu sắc & bố cục</u>.</p>
 
 ```css
 body {
@@ -212,13 +205,13 @@ body {
   <div class="brutal-card">
     <p><b>❌ Prompt chưa tốt</b></p>
     <p class="mt-3">"Làm cho tôi 1 trang web giới thiệu bản thân."</p>
-    <p class="mt-3">→ Kết quả <u>sơ sài, khó chạy</u>.</p>
+
   </div>
   <div class="brutal-card-lime">
-    <p><b>✅ Prompt chuẩn 3R</b></p>
-    <p class="mt-2">• <b>Role:</b> Chuyên gia UI/UX</p>
-    <p>• <b>Req:</b> Đủ 4 mục + gu màu</p>
-    <p>• <b>Rules:</b> Gộp <u>1 file <code>index.html</code></u></p>
+    <p><b>✅ Prompt chuẩn </b></p>
+    <p class="mt-2">• <b>Tài liệu:</b>Thông tin cá nhân , ảnh minh họa, phong cách mong muốn</p>
+    <p>• <b>Yêu cầu:</b> Làm một trang web portfolio dựa vào thông tin đính kèm</p>
+    <p>• <b>Quy tắc:</b> Tạo 1 file index.html duy nhất </p>
   </div>
 </div>
 
@@ -234,12 +227,19 @@ body {
 
 <div class="brutal-badge">4. PRACTISE · THỰC HÀNH CÓ HƯỚNG DẪN (1/2)</div>
 
-# Bước 1: Tạo khung `index.html`
+# Bước 1: Tạo tài liệu thông tin cá nhân
 
 <div class="brutal-card mt-4 space-y-3">
-  <p>1. Copy <u>Prompt 3R mẫu</u> thầy/cô gửi trong khung chat.</p>
-  <p>2. Thay <code>[Tên]</code>, <code>[Ngành]</code>, <code>[Sở thích]</code> bằng thông tin của em.</p>
-  <p>3. Dán code vào Notepad → lưu tên <code>index.html</code> → mở bằng Chrome.</p>
+
+    'name' : 'Nguyen Van A'
+    'avatar:''
+    'age' : 17
+    'school' : '' 
+    'hobbies': ''
+    'favorite_subject':''
+    'awards': ''
+    'desired_university:''
+
 </div>
 
 <!--
@@ -255,15 +255,12 @@ body {
 
 <div class="brutal-badge">4. PRACTISE · THỰC HÀNH CÓ HƯỚNG DẪN (2/2)</div>
 
-# Bước 2: Cùng đọc & sửa 2 chỗ
+# Bước 2: Giao việc cho AI
 
-<div class="brutal-card mt-4 space-y-4">
-  <p><b>Tương tác 1 (HTML):</b> Nhấn <code>Ctrl + F</code> tìm thẻ <code>&lt;h1&gt;</code> và sửa thành slogan của em.</p>
-  <p><b>Tương tác 2 (CSS):</b> Tìm mã màu trong <code>&lt;style&gt;</code> và thử đổi sang 1 màu mới → nhấn <code>F5</code>.</p>
-</div>
-
-<div class="brutal-warn mt-5">
-  Mục tiêu: Em tự thấy <u>mình điều khiển được code</u> chỉ sau 1 phím F5!
+<div class="brutal-card mt-3 space-y-3">
+  <p><b>Bước 1:</b> Tìm phong cách thiết kế mà mình thích</p>
+  <p><b>Bước 2:</b> Đính kèm tài liệu vào AI và ra lệnh </p>
+ <p><b>Bước 3:</b> Chạy thử </p>
 </div>
 
 <!--
@@ -279,8 +276,8 @@ body {
 
 # Nhiệm vụ độc lập (9 phút)
 
-<div class="brutal-card-lime mt-3 space-y-3">
-  <p>1. <b>Tự chọn bảng màu</b> trên Google <code>color picker</code> & gắn link liên hệ thật.</p>
+<div class="brutal-card mt-3 space-y-3">
+  <p>1. <b>Chỉnh sửa</b> tìm một điểm chưa ưng ý và yêu cầu AI chỉnh sửa</p>
   <p>2. <b>Tự viết yêu cầu nâng cấp</b> thêm 1 tính năng (VD: <u>đếm ngược ngày thi THPT</u> / <u>gõ chữ tự động</u>).</p>
   <p>3. <b>Xuất bản web</b> qua <code>app.netlify.com/drop</code> (hoặc gửi file GV xuất bản giúp).</p>
 </div>
@@ -324,7 +321,7 @@ body {
 
 <div class="brutal-card mt-4 space-y-4">
   <p>1. Website gồm 3 lớp: <u>HTML</u> (khung), <u>CSS</u> (đẹp), <u>JS</u> (tương tác).</p>
-  <p>2. Dùng AI hiệu quả nhờ công thức <u>3R</u> (Role – Req – Rules).</p>
+  <p>2. Cách ra lệnh cho AI hiệu quả.</p>
   <p>3. Người giỏi Tin học là người <u>đọc hiểu & làm chủ sản phẩm</u>.</p>
 </div>
 
@@ -345,7 +342,7 @@ body {
   <p>📌 <b>BTVN:</b> Thêm <u>ảnh đại diện thật</u> + viết thêm 1 mục <u>"Dự án / Kỷ niệm lớp 12"</u> vào file <code>index.html</code> rồi gửi link cho thầy/cô.</p>
 </div>
 
-<div class="brutal-card mt-5">
+<div class="brutal-card mt-4">
   <p>🗺️ <b>Khóa Tin học Ứng dụng 12 (1-1):</b> Web đa trang · AI thực chiến · Mạng & An toàn số · <u>Ôn thi THPT điểm cao</u>.</p>
 </div>
 
